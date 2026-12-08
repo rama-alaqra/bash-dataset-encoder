@@ -1,4 +1,4 @@
-# Linux-Shell-Script-Project-Encoding-
+# Bash Dataset Encoder
 
 # Data Verification and Encoding Script
 
